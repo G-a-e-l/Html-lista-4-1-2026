@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function Inserir(){
+
+
+
+
+         let x = document.createElement("td");
+         let xx = document.createElement("tr");
+         x.innerHTML = document.getElementById("fei").value;
+         document.getElementById("tabela").appendChild(xx);
+         xx.appendChild(x);
+
+
+
+
+
+
+         let y = document.createElement("td");
+         y.innerHTML = document.getElementById("niv").value;
+         xx.appendChild(y);
+
+
+
+
+         
+
+
+        }
+
+
+    </script>
+</head>
+<body>
+   
+    <div id="formulário" class="painel">
+        <div class="painel-cab">Meus feitiços</div>
+        <div class="painel-bd">
+        Feitiços: <input type="text" id="fei">
+        Nível: <input type="text" id="niv">
+        <button onclick="Inserir()">Inserir</button>
+        </div>
+        </div>
+        </div>
+        <div class="res">
+        <div class="painel-res">
+        <div class="panel-res-bd">
+        <table class="table" id="tabela">
+        <tr>
+            <th id="table-fei">Feitiço</th>
+            <th id="table-niv">Nível</th>
+        </tr>
+
+
+
+
+</table>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+</body>
+</html>
+
